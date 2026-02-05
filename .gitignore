@@ -1,0 +1,27 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Local Config (Security)
+config.json
+data/*
+!data/.gitkeep
+!data/*.py
+logs/*
+!logs/.gitkeep
+# main_old.py - Deleted
+# test_order.py - Deleted
+# CODE_ANALYSIS.md - Keep for docs
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini

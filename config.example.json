@@ -1,0 +1,15 @@
+{
+    "exchange": "binance",
+    "api_key": "YOUR_API_KEY",
+    "secret": "YOUR_SECRET_KEY",
+    "symbol": "ETH/USDT",
+    "timeframe": "1m",
+    "market_type": "spot",
+    "strategy_short_window": 2,
+    "strategy_long_window": 5,
+    "order_amount": 0.05,
+    "leverage": 1,
+    "risk_limit": 0.05,
+    "sandbox": true,
+    "proxy": "http://127.0.0.1:7897"
+}
